@@ -44,4 +44,4 @@ Before this I worked IT help desk support at Veoneer. My coursework added hands-
 ## Contact
 
 - GitHub: [@mahirv099](https://github.com/mahirv099)
-- LinkedIn: _add your profile URL here_
+- LinkedIn: [mahir-vahora](https://www.linkedin.com/in/mahir-vahora-b6993016a)
