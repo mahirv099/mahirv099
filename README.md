@@ -9,7 +9,7 @@ Most of what I know, I learned by building it. The repositories below are the wo
 ## Projects
 
 **SIEM and detection engineering**
-- [cyt300-elk-siem](https://github.com/mahirv099/cyt300-elk-siem) — a clinic SIEM on the ELK stack: log pipeline, detection rules mapped to MITRE ATT&CK, dashboards, hardening and measured detection times. Capstone, graded A+.
+- [clinic-siem-elk](https://github.com/mahirv099/clinic-siem-elk) — a clinic SIEM on the ELK stack: log pipeline, detection rules mapped to MITRE ATT&CK, dashboards, hardening and measured detection times. Capstone, graded A+.
 - [windows-eventlog-tamper-detection](https://github.com/mahirv099/windows-eventlog-tamper-detection) — detecting the five ways Windows event logging gets disabled, with the Sysmon config and hunt queries to catch each.
 - [iot-security-monitoring](https://github.com/mahirv099/iot-security-monitoring) — monitoring MQTT sensor traffic in the cloud with Suricata and Kibana.
 
